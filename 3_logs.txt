@@ -1,0 +1,30 @@
+2025-10-31 10:45:12,552 - INFO - ============================================================
+2025-10-31 10:45:12,553 - INFO - Starting Blob Detection, Harris Corner, Pyramids, and Gabor Tasks
+2025-10-31 10:45:12,553 - INFO - ============================================================
+2025-10-31 10:45:12,553 - INFO - Task 1: Blob detection
+2025-10-31 10:45:12,632 - INFO - Detected 2 blobs
+2025-10-31 10:45:12,633 - INFO - Task 1 completed successfully
+2025-10-31 10:45:12,633 - INFO - Task 2: Harris Corner detection
+2025-10-31 10:45:12,670 - INFO - Harris corner detection applied
+2025-10-31 10:45:12,671 - INFO - Task 2 completed successfully
+2025-10-31 10:45:12,671 - INFO - Task 3: Image Pyramids
+2025-10-31 10:45:12,677 - INFO - Creating Gaussian Pyramid
+2025-10-31 10:45:12,680 - INFO - Gaussian pyramid level 1 size: (450, 349)
+2025-10-31 10:45:12,681 - INFO - Gaussian pyramid level 2 size: (225, 175)
+2025-10-31 10:45:12,682 - INFO - Gaussian pyramid level 3 size: (113, 88)
+2025-10-31 10:45:12,682 - INFO - Creating Laplacian Pyramid
+2025-10-31 10:45:12,691 - INFO - Laplacian pyramid level 0 size: (900, 698)
+2025-10-31 10:45:12,694 - INFO - Laplacian pyramid level 1 size: (450, 349)
+2025-10-31 10:45:12,695 - INFO - Laplacian pyramid level 2 size: (225, 175)
+2025-10-31 10:45:12,695 - INFO - Task 3 completed successfully
+2025-10-31 10:45:12,696 - INFO - Task 4: Gabor filter banks
+2025-10-31 10:45:12,701 - INFO - Creating Gabor filter bank with 4 orientations
+2025-10-31 10:45:12,732 - INFO - Gabor filter applied with theta=0.00 radians (0 degrees)
+2025-10-31 10:45:12,758 - INFO - Gabor filter applied with theta=0.79 radians (45 degrees)
+2025-10-31 10:45:12,782 - INFO - Gabor filter applied with theta=1.57 radians (90 degrees)
+2025-10-31 10:45:12,805 - INFO - Gabor filter applied with theta=2.36 radians (135 degrees)
+2025-10-31 10:45:12,897 - INFO - Gabor filter bank composite created
+2025-10-31 10:45:12,897 - INFO - Task 4 completed successfully
+2025-10-31 10:45:12,898 - INFO - ============================================================
+2025-10-31 10:45:12,898 - INFO - All tasks completed successfully!
+2025-10-31 10:45:12,898 - INFO - ============================================================

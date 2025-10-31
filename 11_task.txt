@@ -1,0 +1,10 @@
+Date: Friday 24-Oct-2025
+Time: 11am – 12:55pm
+Lab : Computer Center Lab
+Objective: 1. Learn to implement and make inference from various different object detection
+models that are available in TensorFlow Hub. Follow the linked notebook.
+
+https://www.tensorflow.org/hub/tutorials/tf2_object_detection#imports_and_setup
+
+
+https://www.tensorflow.org/hub/tutorials/tf2_object_detection?hl=hi

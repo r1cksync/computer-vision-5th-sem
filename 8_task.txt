@@ -1,0 +1,10 @@
+Date: Friday 26-Sep-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: Today, we will experiment with visualizing CNNs, which should help you connect with
+some of the concepts covered in the lecture. The blog explores visualization of filters and feature
+maps, along with code implementations. Your assignment is to follow these experiments and
+implement your own version of the code.
+https://machinelearningmastery.com/how-to-visualize-filters-and-feature-maps-in-convolutional-neural-networks/
+a similar implementation in Kaggle
+https://www.kaggle.com/code/arpitjain007/guide-to-visualize-filters-and-feature-maps-in-cnn 

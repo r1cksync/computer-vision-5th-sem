@@ -1,0 +1,58 @@
+2025-10-31 10:56:23,913 - INFO - ============================================================
+2025-10-31 10:56:23,913 - INFO - Starting AdaBoost and Viola-Jones Tasks
+2025-10-31 10:56:23,913 - INFO - ============================================================
+2025-10-31 10:56:23,914 - INFO - Task 1: Understanding and Implementing AdaBoost
+2025-10-31 10:56:23,914 - INFO - Generating synthetic dataset...
+2025-10-31 10:56:23,918 - INFO - Dataset shape: (1000, 20)
+2025-10-31 10:56:23,918 - INFO - Class distribution: [502 498]
+2025-10-31 10:56:23,920 - INFO - Training samples: 700
+2025-10-31 10:56:23,920 - INFO - Test samples: 300
+2025-10-31 10:56:23,920 - INFO - 
+Training single Decision Tree...
+2025-10-31 10:56:23,932 - INFO - Single Decision Tree Accuracy: 0.6800
+2025-10-31 10:56:23,932 - INFO - 
+Training AdaBoost with various estimators...
+2025-10-31 10:56:23,962 - INFO - AdaBoost (1 estimators) Accuracy: 0.6800
+2025-10-31 10:56:24,028 - INFO - AdaBoost (5 estimators) Accuracy: 0.7533
+2025-10-31 10:56:24,164 - INFO - AdaBoost (10 estimators) Accuracy: 0.7800
+2025-10-31 10:56:24,441 - INFO - AdaBoost (25 estimators) Accuracy: 0.8133
+2025-10-31 10:56:24,887 - INFO - AdaBoost (50 estimators) Accuracy: 0.8467
+2025-10-31 10:56:25,722 - INFO - AdaBoost (100 estimators) Accuracy: 0.8500
+2025-10-31 10:56:25,722 - INFO - 
+Training final AdaBoost model with 50 estimators...
+2025-10-31 10:56:26,237 - INFO - Final AdaBoost Accuracy: 0.8467
+2025-10-31 10:56:26,237 - INFO - 
+Classification Report:
+2025-10-31 10:56:26,249 - INFO - 
+              precision    recall  f1-score   support
+
+           0       0.89      0.82      0.85       160
+           1       0.81      0.88      0.84       140
+
+    accuracy                           0.85       300
+   macro avg       0.85      0.85      0.85       300
+weighted avg       0.85      0.85      0.85       300
+
+2025-10-31 10:56:26,986 - INFO - AdaBoost performance plot saved
+2025-10-31 10:56:27,276 - INFO - Feature importance plot saved
+2025-10-31 10:56:27,875 - INFO - Confusion matrix saved
+2025-10-31 10:56:27,876 - INFO - AdaBoost explanation saved
+2025-10-31 10:56:27,876 - INFO - Task 1 completed successfully
+2025-10-31 10:56:27,877 - INFO - Task 2: Viola-Jones Face Detection using OpenCV
+2025-10-31 10:56:27,877 - INFO - Loading Haar Cascade classifier...
+2025-10-31 10:56:27,981 - INFO - Haar Cascade classifier loaded successfully
+2025-10-31 10:56:28,004 - INFO - Image shape: (900, 698, 3)
+2025-10-31 10:56:28,004 - INFO - Detecting faces...
+2025-10-31 10:56:30,341 - INFO - Number of faces detected: 0
+2025-10-31 10:56:30,348 - INFO - Face detection result saved
+2025-10-31 10:56:30,348 - INFO - 
+Trying different Haar Cascade classifiers...
+2025-10-31 10:56:30,500 - INFO - Eye - Detected: 0 objects
+2025-10-31 10:56:30,774 - INFO - Smile - Detected: 18 objects
+2025-10-31 10:56:31,102 - INFO - Profile Face - Detected: 0 objects
+2025-10-31 10:56:31,109 - INFO - Viola-Jones explanation saved
+2025-10-31 10:56:31,814 - INFO - Comparison visualization saved
+2025-10-31 10:56:31,815 - INFO - Task 2 completed successfully
+2025-10-31 10:56:31,821 - INFO - ============================================================
+2025-10-31 10:56:31,821 - INFO - All tasks completed successfully!
+2025-10-31 10:56:31,821 - INFO - ============================================================

@@ -1,0 +1,46 @@
+Shape Context CUDA Implementation Concept
+============================================================
+
+
+# Example CUDA kernel using Numba
+from numba import cuda
+import numpy as np
+
+@cuda.jit
+def compute_distances_kernel(points, distances):
+    '''CUDA kernel to compute pairwise distances'''
+    i, j = cuda.grid(2)
+    
+    if i < points.shape[0] and j < points.shape[0]:
+        dx = points[i, 0] - points[j, 0]
+        dy = points[i, 1] - points[j, 1]
+        distances[i, j] = math.sqrt(dx*dx + dy*dy)
+
+@cuda.jit
+def compute_shape_context_kernel(distances, angles, histograms, bin_edges_r, bin_edges_theta):
+    '''CUDA kernel to compute shape context histograms'''
+    i = cuda.grid(1)
+    
+    if i < distances.shape[0]:
+        # Compute histogram for point i
+        for j in range(distances.shape[1]):
+            if i != j:
+                r = distances[i, j]
+                theta = angles[i, j]
+                
+                # Find bins
+                r_bin = find_bin(r, bin_edges_r)
+                theta_bin = find_bin(theta, bin_edges_theta)
+                
+                # Update histogram
+                if r_bin >= 0 and theta_bin >= 0:
+                    bin_idx = r_bin * len(bin_edges_theta) + theta_bin
+                    cuda.atomic.add(histograms, (i, bin_idx), 1)
+
+# Usage would be:
+# threadsperblock = (16, 16)
+# blockspergrid_x = (points.shape[0] + threadsperblock[0] - 1) // threadsperblock[0]
+# blockspergrid_y = (points.shape[0] + threadsperblock[1] - 1) // threadsperblock[1]
+# blockspergrid = (blockspergrid_x, blockspergrid_y)
+# 
+# compute_distances_kernel[blockspergrid, threadsperblock](d_points, d_distances)

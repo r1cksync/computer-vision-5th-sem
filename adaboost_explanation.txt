@@ -1,0 +1,23 @@
+
+        AdaBoost (Adaptive Boosting) Algorithm Explanation:
+        
+        1. Initialize: Set equal weights to all training samples (w_i = 1/N)
+        
+        2. For each iteration t = 1 to T:
+           a. Train a weak classifier h_t on weighted training data
+           b. Calculate error rate: epsilon_t = sum of weights of misclassified samples
+           c. Calculate classifier weight: alpha_t = 0.5 * ln((1 - epsilon_t) / epsilon_t)
+           d. Update sample weights:
+              - Increase weights for misclassified samples
+              - Decrease weights for correctly classified samples
+              - w_i = w_i * exp(alpha_t) if misclassified, else w_i * exp(-alpha_t)
+           e. Normalize weights
+        
+        3. Final prediction: H(x) = sign(sum(alpha_t * h_t(x)))
+        
+        Key Concepts:
+        - Focuses on hard-to-classify examples by increasing their weights
+        - Combines weak learners into a strong learner
+        - Each weak learner's contribution is weighted by its accuracy
+        - Works well with decision stumps (trees with depth=1)
+        

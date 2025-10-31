@@ -1,0 +1,40 @@
+
+        Viola-Jones Face Detection Algorithm:
+        
+        1. Haar-like Features:
+           - Simple rectangular features
+           - Edge features, line features, four-rectangle features
+           - Computed using integral image for fast calculation
+        
+        2. Integral Image:
+           - Allows rapid feature calculation
+           - Sum of rectangle = 4 array references
+           - Enables real-time performance
+        
+        3. AdaBoost Training:
+           - Select best features from 180,000+ possible features
+           - Combine weak classifiers into strong classifier
+           - Typical: 200 features selected from thousands
+        
+        4. Cascade of Classifiers:
+           - Series of increasingly complex classifiers
+           - Early rejection of non-face regions
+           - Most computation on likely face regions
+           - Typical: 38 stages in cascade
+        
+        5. Detection Process:
+           - Slide window across image at multiple scales
+           - Apply cascade at each position
+           - If all stages pass, classify as face
+        
+        Advantages:
+        - Very fast (real-time on 2001 hardware)
+        - High detection rate
+        - Low false positive rate with cascade
+        
+        Parameters in OpenCV:
+        - scaleFactor: How much image size is reduced at each scale (1.1 = 10%)
+        - minNeighbors: How many neighbors each rectangle should have (higher = fewer detections)
+        - minSize: Minimum object size
+        - flags: CASCADE_SCALE_IMAGE for faster processing
+        

@@ -1,0 +1,10 @@
+Date: Friday 19-Sep-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: In this tutorial, we will explore depthwise separable convolutions (DSC) and how they
+can be used to accelerate convolutional neural network (CNN) models for image processing.
+Key Learning Objectives
+* What depthwise, pointwise, and depthwise separable convolutions are
+* How to implement depthwise separable convolutions in TensorFlow
+* How to integrate them into computer vision models
+https://machinelearningmastery.com/using-depthwise-separable-convolutions-in-tensorflow/

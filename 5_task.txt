@@ -1,0 +1,10 @@
+Date: Friday 29-Aug-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: Refer the following blog and implement Shape Context Descriptor for character
+recognition. Also experiment, on how to make the same code CUDA enabled.
+
+https://medium.com/machine-learning-world/shape-context-descriptor-and-fast-characters-
+recognition-c031eac726f9
+
+https://www.kdnuggets.com/writing-your-first-gpu-kernel-in-python-with-numba-and-cuda

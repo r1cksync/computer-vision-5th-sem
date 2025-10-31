@@ -1,0 +1,11 @@
+Date: Friday 11-Sep-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: Experiment with Vanishing and Exploding gradient problem using the reference article
+below :
+
+https://www.geeksforgeeks.org/deep-learning/vanishing-and-exploding-gradients-problems-in-
+deep-learning/
+
+Image Classification using EfficientNet
+https://keras.io/examples/vision/image_classification_efficientnet_fine_tuning/

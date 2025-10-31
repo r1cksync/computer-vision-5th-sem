@@ -1,0 +1,23 @@
+Date: Friday 25-July-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: Perform the following image processing tasks using the Python Imaging Library
+(Pillow) and get hands-on experience with its functionalities. Refer to the link below.
+1. Using the image class
+2. converting to jpeg
+3. create jpeg thumbnail
+4. identify image file
+5. Cutting, pasting, merging images
+6. Geometrical transformation
+7. Colour transformation
+8. Applying Filters
+9. Point Operations
+10. Enhancing Images
+11. Image Sequences
+12. Printing images as pdf
+13. Reading from Binary data
+14. Reading from url
+15. Reading from tar archive
+16. Batch processing
+
+Reference: https://pillow.readthedocs.io/en/stable/handbook/tutorial.html

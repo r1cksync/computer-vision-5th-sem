@@ -1,0 +1,15 @@
+Date: Friday 22-Aug-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: 1. Implement Image classification task
+1.1 Using SIFT features
+1.2 Using HOG descriptor
+2. Implement Image Segmentation using Mean Shift Segmentation.
+
+Reference:
+https://aihubprojects.com/sift-knn-cifar10-image-classification-python-code/
+
+https://medium.com/swlh/histogram-of-oriented-gradients-hog-for-multiclass-image-classification-
+and-image-recommendation-cf0ea2caaae8
+
+https://www.geeksforgeeks.org/computer-vision/image-segmentation-using-mean-shift-clustering/

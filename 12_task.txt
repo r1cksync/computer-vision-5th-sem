@@ -1,0 +1,6 @@
+Date: Friday 31-Oct-2025
+Time: 11am – 12:55pm
+Lab : CP Lab
+Objective: 1. To learn about Selective Search Algorithm using OpenCV library. Follow the given
+blog to understand and implement the algorithm.
+https://www.geeksforgeeks.org/computer-vision/opencv-selective-search-for-object-detection/

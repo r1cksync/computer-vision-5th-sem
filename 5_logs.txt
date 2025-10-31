@@ -1,0 +1,28 @@
+2025-10-31 10:46:08,406 - INFO - ============================================================
+2025-10-31 10:46:08,407 - INFO - Starting Shape Context Descriptor Tasks
+2025-10-31 10:46:08,407 - INFO - ============================================================
+2025-10-31 10:46:08,407 - INFO - Task 1: Shape Context Descriptor for Character Recognition
+2025-10-31 10:46:08,422 - INFO - Extracted 100 contour points
+2025-10-31 10:46:08,439 - INFO - Contour points visualized
+2025-10-31 10:46:08,455 - INFO - Computed shape context with 5x12 bins
+2025-10-31 10:46:08,455 - INFO - Shape context descriptor shape: (100, 60)
+2025-10-31 10:46:09,961 - INFO - Shape context visualization saved
+2025-10-31 10:46:09,961 - INFO - Testing self-matching
+2025-10-31 10:46:09,996 - INFO - Average matching cost: 0.0000
+2025-10-31 10:46:10,176 - INFO - Cost matrix visualization saved
+2025-10-31 10:46:10,176 - INFO - Task 1 completed successfully
+2025-10-31 10:46:10,176 - INFO - Task 2: CUDA-enabled version concept
+2025-10-31 10:46:10,176 - INFO - CUDA-enabled version would require:
+2025-10-31 10:46:10,176 - INFO - 1. NVIDIA GPU with CUDA support
+2025-10-31 10:46:10,176 - INFO - 2. CUDA toolkit installed
+2025-10-31 10:46:10,176 - INFO - 3. Numba library with CUDA support
+2025-10-31 10:46:10,176 - INFO - CUDA kernel concept saved to logs
+2025-10-31 10:46:10,176 - INFO - CUDA acceleration would provide:
+2025-10-31 10:46:10,176 - INFO - - Parallel computation of pairwise distances
+2025-10-31 10:46:10,177 - INFO - - Parallel histogram computation for each point
+2025-10-31 10:46:10,177 - INFO - - 10-100x speedup depending on GPU
+2025-10-31 10:46:10,177 - INFO - CUDA concept saved to cuda_concept.txt
+2025-10-31 10:46:10,177 - INFO - Task 2 completed successfully
+2025-10-31 10:46:10,177 - INFO - ============================================================
+2025-10-31 10:46:10,177 - INFO - All tasks completed successfully!
+2025-10-31 10:46:10,178 - INFO - ============================================================

@@ -1,0 +1,70 @@
+2025-10-31 10:43:15,154 - INFO - ============================================================
+2025-10-31 10:43:15,155 - INFO - Starting Pillow Image Processing Tasks
+2025-10-31 10:43:15,155 - INFO - ============================================================
+2025-10-31 10:43:15,155 - INFO - Task 1: Using the image class
+2025-10-31 10:43:15,174 - INFO - Image format: JPEG
+2025-10-31 10:43:15,175 - INFO - Image size: (698, 900)
+2025-10-31 10:43:15,176 - INFO - Image mode: RGB
+2025-10-31 10:43:15,176 - INFO - Task 1 completed successfully
+2025-10-31 10:43:15,176 - INFO - Task 2: Converting to JPEG
+2025-10-31 10:43:15,187 - INFO - Image saved as JPEG: output_converted.jpg
+2025-10-31 10:43:15,187 - INFO - Task 2 completed successfully
+2025-10-31 10:43:15,193 - INFO - Task 3: Creating JPEG thumbnail
+2025-10-31 10:43:15,197 - INFO - Thumbnail created with size: (99, 128)
+2025-10-31 10:43:15,197 - INFO - Task 3 completed successfully
+2025-10-31 10:43:15,197 - INFO - Task 4: Identifying image file
+2025-10-31 10:43:15,197 - INFO - Format: JPEG, Size: (698, 900), Mode: RGB
+2025-10-31 10:43:15,198 - INFO - Task 4 completed successfully
+2025-10-31 10:43:15,198 - INFO - Task 5: Cutting, pasting, merging images
+2025-10-31 10:43:15,200 - INFO - Cropped image saved with size: (349, 450)
+2025-10-31 10:43:15,204 - INFO - Pasted image saved
+2025-10-31 10:43:15,214 - INFO - Merged channels image saved
+2025-10-31 10:43:15,214 - INFO - Task 5 completed successfully
+2025-10-31 10:43:15,216 - INFO - Task 6: Geometrical transformation
+2025-10-31 10:43:15,223 - INFO - Rotated image saved
+2025-10-31 10:43:15,229 - INFO - Flipped image saved
+2025-10-31 10:43:15,242 - INFO - Resized image saved with size: (349, 450)
+2025-10-31 10:43:15,242 - INFO - Task 6 completed successfully
+2025-10-31 10:43:15,243 - INFO - Task 7: Colour transformation
+2025-10-31 10:43:15,247 - INFO - Grayscale image saved
+2025-10-31 10:43:15,253 - INFO - RGB image saved
+2025-10-31 10:43:15,253 - INFO - Task 7 completed successfully
+2025-10-31 10:43:15,253 - INFO - Task 8: Applying Filters
+2025-10-31 10:43:15,300 - INFO - Blurred image saved
+2025-10-31 10:43:15,324 - INFO - Contour image saved
+2025-10-31 10:43:15,345 - INFO - Sharpened image saved
+2025-10-31 10:43:15,368 - INFO - Edge enhanced image saved
+2025-10-31 10:43:15,369 - INFO - Task 8 completed successfully
+2025-10-31 10:43:15,370 - INFO - Task 9: Point Operations
+2025-10-31 10:43:15,376 - INFO - Point operation applied and saved
+2025-10-31 10:43:15,376 - INFO - Task 9 completed successfully
+2025-10-31 10:43:15,377 - INFO - Task 10: Enhancing Images
+2025-10-31 10:43:15,387 - INFO - Brightness enhanced image saved
+2025-10-31 10:43:15,408 - INFO - Contrast enhanced image saved
+2025-10-31 10:43:15,426 - INFO - Color enhanced image saved
+2025-10-31 10:43:15,455 - INFO - Sharpness enhanced image saved
+2025-10-31 10:43:15,455 - INFO - Task 10 completed successfully
+2025-10-31 10:43:15,456 - INFO - Task 11: Image Sequences
+2025-10-31 10:43:16,496 - INFO - Animated GIF created with image sequence
+2025-10-31 10:43:16,496 - INFO - Task 11 completed successfully
+2025-10-31 10:43:16,499 - INFO - Task 12: Printing images as PDF
+2025-10-31 10:43:16,581 - INFO - Image saved as PDF
+2025-10-31 10:43:16,582 - INFO - Task 12 completed successfully
+2025-10-31 10:43:16,582 - INFO - Task 13: Reading from Binary data
+2025-10-31 10:43:16,592 - INFO - Image read from binary data and saved
+2025-10-31 10:43:16,592 - INFO - Task 13 completed successfully
+2025-10-31 10:43:16,593 - INFO - Task 14: Reading from URL
+2025-10-31 10:43:17,462 - INFO - Image downloaded from URL and saved
+2025-10-31 10:43:17,462 - INFO - Task 14 completed successfully
+2025-10-31 10:43:17,465 - INFO - Task 15: Reading from tar archive
+2025-10-31 10:43:17,492 - INFO - Image read from tar archive and saved
+2025-10-31 10:43:17,492 - INFO - Task 15 completed successfully
+2025-10-31 10:43:17,493 - INFO - Task 16: Batch processing
+2025-10-31 10:43:17,506 - INFO - Batch processed: thumbnail
+2025-10-31 10:43:17,511 - INFO - Batch processed: grayscale
+2025-10-31 10:43:17,558 - INFO - Batch processed: blur
+2025-10-31 10:43:17,564 - INFO - Batch processed: rotate
+2025-10-31 10:43:17,564 - INFO - Task 16 completed successfully
+2025-10-31 10:43:17,565 - INFO - ============================================================
+2025-10-31 10:43:17,565 - INFO - All tasks completed successfully!
+2025-10-31 10:43:17,565 - INFO - ============================================================

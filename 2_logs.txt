@@ -1,0 +1,46 @@
+2025-10-31 10:43:43,551 - INFO - ============================================================
+2025-10-31 10:43:43,552 - INFO - Starting OpenCV and scikit-image Image Processing Tasks
+2025-10-31 10:43:43,552 - INFO - ============================================================
+2025-10-31 10:43:43,552 - INFO - Task 1: 2D convolution operation
+2025-10-31 10:43:43,590 - INFO - 2D convolution applied with kernel shape: (5, 5)
+2025-10-31 10:43:43,591 - INFO - Task 1 completed successfully
+2025-10-31 10:43:43,591 - INFO - Task 2: Image smoothing using box filter
+2025-10-31 10:43:43,606 - INFO - Box filter applied with kernel size (5, 5)
+2025-10-31 10:43:43,606 - INFO - Task 2 completed successfully
+2025-10-31 10:43:43,606 - INFO - Task 3: Gaussian Blurring
+2025-10-31 10:43:43,628 - INFO - Gaussian blur applied with kernel size (5, 5)
+2025-10-31 10:43:43,628 - INFO - Task 3 completed successfully
+2025-10-31 10:43:43,629 - INFO - Task 4: Median Blurring
+2025-10-31 10:43:43,644 - INFO - Median blur applied with kernel size 5
+2025-10-31 10:43:43,644 - INFO - Task 4 completed successfully
+2025-10-31 10:43:43,644 - INFO - Task 5: Bilateral Filtering
+2025-10-31 10:43:43,682 - INFO - Bilateral filter applied with d=9, sigmaColor=75, sigmaSpace=75
+2025-10-31 10:43:43,682 - INFO - Task 5 completed successfully
+2025-10-31 10:43:43,683 - INFO - Task 6: Template Matching with single object
+2025-10-31 10:43:43,726 - INFO - Template matching completed. Max correlation: 1.0000
+2025-10-31 10:43:43,726 - INFO - Task 6 completed successfully
+2025-10-31 10:43:43,727 - INFO - Task 7: Template Matching with multiple objects
+2025-10-31 10:43:43,757 - INFO - Template matching completed. Found 27 matches above threshold 0.8
+2025-10-31 10:43:43,758 - INFO - Task 7 completed successfully
+2025-10-31 10:43:43,758 - INFO - Task 8: Canny Edge detection
+2025-10-31 10:43:43,771 - INFO - Canny edge detection applied with thresholds (100, 200)
+2025-10-31 10:43:43,771 - INFO - Task 8 completed successfully
+2025-10-31 10:43:43,772 - INFO - Task 9: Sobel Edge detection
+2025-10-31 10:43:43,802 - INFO - Sobel edge detection applied with ksize=5
+2025-10-31 10:43:43,802 - INFO - Task 9 completed successfully
+2025-10-31 10:43:43,803 - INFO - Task 10: Roberts Edge detection
+2025-10-31 10:43:46,859 - INFO - Roberts edge detection applied
+2025-10-31 10:43:46,859 - INFO - Task 10 completed successfully
+2025-10-31 10:43:46,859 - INFO - Task 11: Down-sample an image
+2025-10-31 10:43:46,871 - INFO - pyrDown: Original size (900, 698) -> (450, 349)
+2025-10-31 10:43:46,874 - INFO - resize: Original size (900, 698) -> (450, 349)
+2025-10-31 10:43:46,874 - INFO - Task 11 completed successfully
+2025-10-31 10:43:46,874 - INFO - Task 12: Up-sample (Interpolate) an image
+2025-10-31 10:43:46,895 - INFO - pyrUp: Original size (900, 698) -> (1800, 1396)
+2025-10-31 10:43:46,909 - INFO - Nearest neighbour: (1800, 1396)
+2025-10-31 10:43:46,925 - INFO - Bilinear interpolation: (1800, 1396)
+2025-10-31 10:43:46,942 - INFO - Bicubic interpolation: (1800, 1396)
+2025-10-31 10:43:46,942 - INFO - Task 12 completed successfully
+2025-10-31 10:43:46,945 - INFO - ============================================================
+2025-10-31 10:43:46,945 - INFO - All tasks completed successfully!
+2025-10-31 10:43:46,945 - INFO - ============================================================

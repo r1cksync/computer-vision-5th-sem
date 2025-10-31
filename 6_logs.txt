@@ -1,0 +1,67 @@
+2025-10-31 10:47:48,296 - INFO - ============================================================
+2025-10-31 10:47:48,296 - INFO - Starting Gradient Problems and EfficientNet Tasks
+2025-10-31 10:47:48,297 - INFO - ============================================================
+2025-10-31 10:47:48,297 - INFO - Task 1: Vanishing Gradient Problem Demonstration
+2025-10-31 10:47:48,297 - INFO - Creating deep network with sigmoid activation (prone to vanishing gradients)
+2025-10-31 10:47:48,553 - INFO - Model created with 12 layers
+2025-10-31 10:47:48,564 - INFO - Training model to observe vanishing gradients...
+2025-10-31 10:47:48,762 - INFO - Epoch 1, Loss: 2.4328
+2025-10-31 10:47:48,792 - INFO - Epoch 2, Loss: 2.4328
+2025-10-31 10:47:48,821 - INFO - Epoch 3, Loss: 2.4328
+2025-10-31 10:47:49,715 - INFO - Vanishing gradient demonstration saved
+2025-10-31 10:47:49,715 - INFO - Task 1 completed successfully
+2025-10-31 10:47:49,715 - INFO - Task 2: Exploding Gradient Problem Demonstration
+2025-10-31 10:47:49,715 - INFO - Creating deep network with large initial weights
+2025-10-31 10:47:49,804 - INFO - Training model to observe exploding gradients...
+2025-10-31 10:47:49,838 - INFO - Epoch 1, Loss: 3614858.0000, Gradient Norm: 8365459.5000
+2025-10-31 10:47:49,859 - INFO - Epoch 2, Loss: 3614858.0000, Gradient Norm: 8365459.5000
+2025-10-31 10:47:49,879 - INFO - Epoch 3, Loss: 3614858.0000, Gradient Norm: 8365459.5000
+2025-10-31 10:47:49,900 - INFO - Epoch 4, Loss: 3614858.0000, Gradient Norm: 8365459.5000
+2025-10-31 10:47:49,922 - INFO - Epoch 5, Loss: 3614858.0000, Gradient Norm: 8365459.5000
+2025-10-31 10:47:50,225 - INFO - Exploding gradient demonstration saved
+2025-10-31 10:47:50,226 - INFO - Task 2 completed successfully
+2025-10-31 10:47:50,226 - INFO - Task 3: Solutions to Gradient Problems
+2025-10-31 10:47:50,226 - INFO - Solution 1: Using Batch Normalization
+2025-10-31 10:47:50,685 - INFO - Model with Batch Normalization created
+2025-10-31 10:47:50,686 - INFO - Solution 2: Using Gradient Clipping
+2025-10-31 10:47:50,687 - INFO - Optimizer with gradient clipping (clipnorm=1.0) configured
+2025-10-31 10:47:50,687 - INFO - Solution 3: Using ReLU activation instead of sigmoid
+2025-10-31 10:47:50,687 - INFO - Solution 4: Using He initialization
+2025-10-31 10:47:50,716 - INFO - Solutions summary:
+2025-10-31 10:47:50,716 - INFO - 1. Batch Normalization - normalizes inputs to each layer
+2025-10-31 10:47:50,717 - INFO - 2. Gradient Clipping - limits gradient magnitude
+2025-10-31 10:47:50,717 - INFO - 3. ReLU activation - doesn't saturate like sigmoid
+2025-10-31 10:47:50,717 - INFO - 4. He initialization - proper weight initialization for ReLU
+2025-10-31 10:47:50,717 - INFO - Task 3 completed successfully
+2025-10-31 10:47:50,717 - INFO - Task 4: Image Classification using EfficientNet
+2025-10-31 10:47:50,717 - INFO - Loading CIFAR-10 dataset...
+2025-10-31 10:48:52,679 - INFO - Training data shape: (50000, 32, 32, 3)
+2025-10-31 10:48:52,679 - INFO - Test data shape: (10000, 32, 32, 3)
+2025-10-31 10:48:52,692 - INFO - Creating EfficientNetB0 model...
+2025-10-31 10:48:58,364 - INFO - Model architecture:
+2025-10-31 10:48:58,386 - INFO - Model: "functional_52"
+\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513
+\u2503 Layer (type)                         \u2503 Output Shape                \u2503         Param # \u2503
+\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529
+\u2502 input_layer_5 (InputLayer)           \u2502 (None, 32, 32, 3)           \u2502               0 \u2502
+\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524
+\u2502 efficientnetb0 (Functional)          \u2502 (None, 1280)                \u2502       4,049,571 \u2502
+\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524
+\u2502 dropout (Dropout)                    \u2502 (None, 1280)                \u2502               0 \u2502
+\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524
+\u2502 dense_31 (Dense)                     \u2502 (None, 10)                  \u2502          12,810 \u2502
+\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518
+ Total params: 4,062,381 (15.50 MB)
+ Trainable params: 12,810 (50.04 KB)
+ Non-trainable params: 4,049,571 (15.45 MB)
+
+2025-10-31 10:48:58,390 - INFO - Training model...
+2025-10-31 10:49:16,838 - INFO - Test accuracy: 0.1050
+2025-10-31 10:49:16,839 - INFO - Test loss: 2.3188
+2025-10-31 10:49:17,182 - INFO - Training history saved
+2025-10-31 10:49:17,183 - WARNING - You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. 
+2025-10-31 10:49:17,561 - INFO - Model saved as efficientnet_cifar10.h5
+2025-10-31 10:49:17,561 - INFO - Task 4 completed successfully
+2025-10-31 10:49:17,580 - INFO - ============================================================
+2025-10-31 10:49:17,580 - INFO - All tasks completed successfully!
+2025-10-31 10:49:17,580 - INFO - ============================================================

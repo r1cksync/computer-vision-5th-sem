@@ -1,0 +1,30 @@
+Date: Friday 1-Aug-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: Using OpenCV and scikit-image library learn to implement following Image processing
+techniques we have covered during our lectures
+Attention must be given to the usage of functions and understanding the arguments passed to the
+it.
+1. 2D convolution operation
+2. Image smoothing using box filter
+3. Gaussian Blurring
+4. Median Blurring
+5. Bilateral Filtering
+6. Template Matching with single object
+7. Template Matching with multiple objects
+8. Canny Edge detection
+9. Sobel Edge detection
+10. Roberts Edge detection
+11. Down-sample an image using cv2.pyrDown() and cv2.resize()
+12. Up-sample (Interpolate) an image using cv2.pyrUp() and cv2.resize()
+I. Nearest neighbour interpolation
+II. Bilinear interpolation
+III. Bicubic interpolation
+
+Reference:
+https://docs.opencv.org/4.x/d4/d13/tutorial_py_filtering.html
+https://docs.opencv.org/4.x/d4/dc6/tutorial_py_template_matching.html
+https://docs.opencv.org/4.x/da/d22/tutorial_py_canny.html
+
+https://scikit-image.org/docs/stable/auto_examples/edges/plot_edge_filter.html#sphx-glr-auto-
+examples-edges-plot-edge-filter-py

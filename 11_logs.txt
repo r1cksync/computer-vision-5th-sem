@@ -1,0 +1,82 @@
+2025-10-31 11:00:54,649 - INFO - ============================================================
+2025-10-31 11:00:54,649 - INFO - Starting TensorFlow Hub Object Detection Tasks
+2025-10-31 11:00:54,649 - INFO - ============================================================
+2025-10-31 11:00:54,650 - INFO - Loading image from C:\Users\user\Downloads\pepe-png-bbtgx0d9p4xh0c5e.jpg
+2025-10-31 11:00:54,668 - INFO - Image shape: (900, 698, 3)
+2025-10-31 11:00:54,668 - INFO - ============================================================
+2025-10-31 11:00:54,669 - INFO - Model 1: SSD MobileNet V2
+2025-10-31 11:00:54,669 - INFO - ============================================================
+2025-10-31 11:00:54,669 - INFO - Loading model from https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2
+2025-10-31 11:00:54,671 - INFO - Using C:\Users\user\AppData\Local\Temp\tfhub_modules to cache modules.
+2025-10-31 11:00:54,807 - WARNING - From C:\Users\user\anaconda3\Lib\site-packages\tensorflow_hub\resolver.py:120: The name tf.gfile.MakeDirs is deprecated. Please use tf.io.gfile.makedirs instead.
+
+2025-10-31 11:00:54,814 - INFO - Downloading TF-Hub Module 'https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2'.
+2025-10-31 11:01:15,216 - INFO - Downloading https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2: 28.47MB
+2025-10-31 11:01:17,120 - INFO - Downloaded https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2, Total size: 31.88MB
+2025-10-31 11:01:17,123 - INFO - Downloaded TF-Hub Module 'https://tfhub.dev/tensorflow/ssd_mobilenet_v2/2'.
+2025-10-31 11:01:17,141 - WARNING - From C:\Users\user\anaconda3\Lib\site-packages\tensorflow_hub\module_v2.py:126: The name tf.saved_model.load_v2 is deprecated. Please use tf.compat.v2.saved_model.load instead.
+
+2025-10-31 11:01:28,759 - INFO - Fingerprint not found. Saved model loading will continue.
+2025-10-31 11:01:28,760 - INFO - path_and_singleprint metric could not be logged. Saved model loading will continue.
+2025-10-31 11:01:28,760 - INFO - Model loaded successfully
+2025-10-31 11:01:28,769 - INFO - Running detection...
+2025-10-31 11:01:32,700 - INFO - Detected 100 objects
+2025-10-31 11:01:32,730 - INFO - Visualizing detections for SSD MobileNet V2
+2025-10-31 11:01:32,732 - INFO - Detected: dining table with score 0.587
+2025-10-31 11:01:32,732 - INFO - Detected: Class 88 with score 0.302
+2025-10-31 11:01:32,733 - INFO - Detected: surfboard with score 0.301
+2025-10-31 11:01:32,738 - INFO - Saved visualization to detections_ssd_mobilenet_v2.jpg
+2025-10-31 11:01:33,174 - INFO - ============================================================
+2025-10-31 11:01:33,175 - INFO - Model 2: EfficientDet D0
+2025-10-31 11:01:33,175 - INFO - ============================================================
+2025-10-31 11:01:33,175 - INFO - Loading model from https://tfhub.dev/tensorflow/efficientdet/d0/1
+2025-10-31 11:01:33,179 - INFO - Downloading TF-Hub Module 'https://tfhub.dev/tensorflow/efficientdet/d0/1'.
+2025-10-31 11:01:47,725 - INFO - Downloaded https://tfhub.dev/tensorflow/efficientdet/d0/1, Total size: 42.05MB
+2025-10-31 11:01:47,728 - INFO - Downloaded TF-Hub Module 'https://tfhub.dev/tensorflow/efficientdet/d0/1'.
+2025-10-31 11:01:53,419 - WARNING - Importing a function (__inference___call___32344) with ops with unsaved custom gradients. Will likely fail if a gradient is requested.
+2025-10-31 11:01:56,947 - WARNING - Importing a function (__inference_EfficientDet-D0_layer_call_and_return_conditional_losses_97451) with ops with unsaved custom gradients. Will likely fail if a gradient is requested.
+2025-10-31 11:01:59,677 - WARNING - Importing a function (__inference_bifpn_layer_call_and_return_conditional_losses_77595) with ops with unsaved custom gradients. Will likely fail if a gradient is requested.
+2025-10-31 11:02:00,421 - WARNING - Importing a function (__inference_EfficientDet-D0_layer_call_and_return_conditional_losses_103456) with ops with unsaved custom gradients. Will likely fail if a gradient is requested.
+2025-10-31 11:02:02,336 - WARNING - Importing a function (__inference_EfficientDet-D0_layer_call_and_return_conditional_losses_93843) with ops with unsaved custom gradients. Will likely fail if a gradient is requested.
+2025-10-31 11:02:02,986 - WARNING - Importing a function (__inference_EfficientDet-D0_layer_call_and_return_conditional_losses_107064) with ops with unsaved custom gradients. Will likely fail if a gradient is requested.
+2025-10-31 11:02:03,545 - WARNING - Importing a function (__inference_bifpn_layer_call_and_return_conditional_losses_75975) with ops with unsaved custom gradients. Will likely fail if a gradient is requested.
+2025-10-31 11:02:12,926 - INFO - Fingerprint not found. Saved model loading will continue.
+2025-10-31 11:02:12,926 - INFO - path_and_singleprint metric could not be logged. Saved model loading will continue.
+2025-10-31 11:02:12,927 - INFO - Model loaded successfully
+2025-10-31 11:02:12,928 - INFO - Running detection...
+2025-10-31 11:02:19,685 - INFO - Detected 100 objects
+2025-10-31 11:02:19,760 - INFO - Visualizing detections for EfficientDet D0
+2025-10-31 11:02:19,761 - INFO - Detected: dining table with score 0.453
+2025-10-31 11:02:19,765 - INFO - Saved visualization to detections_efficientdet_d0.jpg
+2025-10-31 11:02:20,168 - INFO - ============================================================
+2025-10-31 11:02:20,168 - INFO - Model 3: Faster R-CNN Inception ResNet V2
+2025-10-31 11:02:20,168 - INFO - ============================================================
+2025-10-31 11:02:20,168 - INFO - Loading model from https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1
+2025-10-31 11:02:20,173 - INFO - Downloading TF-Hub Module 'https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1'.
+2025-10-31 11:02:39,868 - INFO - Downloading https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1: 20.00MB
+2025-10-31 11:02:55,921 - INFO - Downloading https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1: 30.00MB
+2025-10-31 11:03:22,222 - INFO - Downloading https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1: 50.00MB
+2025-10-31 11:03:38,244 - INFO - Downloading https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1: 80.00MB
+2025-10-31 11:03:54,280 - INFO - Downloading https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1: 150.00MB
+2025-10-31 11:04:10,611 - INFO - Downloading https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1: 220.00MB
+2025-10-31 11:04:16,419 - INFO - Downloaded https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1, Total size: 273.85MB
+2025-10-31 11:04:16,425 - INFO - Downloaded TF-Hub Module 'https://tfhub.dev/google/faster_rcnn/openimages_v4/inception_resnet_v2/1'.
+2025-10-31 11:04:33,175 - INFO - Saver not created because there are no variables in the graph to restore
+2025-10-31 11:05:27,216 - INFO - Fingerprint not found. Saved model loading will continue.
+2025-10-31 11:05:27,216 - INFO - path_and_singleprint metric could not be logged. Saved model loading will continue.
+2025-10-31 11:05:27,270 - INFO - Model loaded successfully
+2025-10-31 11:05:27,272 - INFO - Running detection...
+2025-10-31 11:05:27,272 - ERROR - Faster R-CNN detection failed: 'AutoTrackable' object is not callable
+2025-10-31 11:05:27,272 - INFO - This may fail without internet connection or TF Hub access
+2025-10-31 11:05:27,469 - INFO - ============================================================
+2025-10-31 11:05:27,469 - INFO - Comparing Models
+2025-10-31 11:05:27,469 - INFO - ============================================================
+2025-10-31 11:05:27,844 - INFO - Model comparison saved
+2025-10-31 11:05:27,844 - INFO - 
+Detection Summary:
+2025-10-31 11:05:27,845 - INFO - SSD MobileNet V2: 100 total, 1 with score >= 0.5
+2025-10-31 11:05:27,845 - INFO - EfficientDet D0: 100 total, 0 with score >= 0.5
+2025-10-31 11:05:27,845 - INFO - ============================================================
+2025-10-31 11:05:27,846 - INFO - All tasks completed!
+2025-10-31 11:05:27,846 - INFO - Note: Some models may fail without internet or TensorFlow Hub access
+2025-10-31 11:05:27,846 - INFO - ============================================================

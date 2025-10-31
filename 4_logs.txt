@@ -1,0 +1,27 @@
+2025-10-31 10:45:50,554 - INFO - ============================================================
+2025-10-31 10:45:50,554 - INFO - Starting Image Classification and Segmentation Tasks
+2025-10-31 10:45:50,554 - INFO - ============================================================
+2025-10-31 10:45:50,554 - INFO - Task 1.1: Image classification using SIFT features
+2025-10-31 10:45:50,674 - INFO - SIFT: Detected 496 keypoints
+2025-10-31 10:45:51,279 - INFO - Created SIFT feature histogram with 50 visual words
+2025-10-31 10:45:51,279 - INFO - Feature vector shape: (50,)
+2025-10-31 10:45:52,342 - INFO - SIFT features extracted and visualized
+2025-10-31 10:45:52,343 - INFO - Task 1.1 completed successfully
+2025-10-31 10:45:52,343 - INFO - Task 1.2: Image classification using HOG descriptor
+2025-10-31 10:45:52,348 - INFO - HOG: Extracted feature vector of size 8100
+2025-10-31 10:45:52,348 - INFO - HOG feature vector shape: (8100,)
+2025-10-31 10:45:52,348 - INFO - HOG feature vector sample (first 10): [0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+2025-10-31 10:45:52,466 - INFO - HOG features extracted and visualized
+2025-10-31 10:45:52,466 - INFO - Task 1.2 completed successfully
+2025-10-31 10:45:52,466 - INFO - Task 2: Image Segmentation using Mean Shift
+2025-10-31 10:45:52,472 - INFO - Original image size: (900, 698)
+2025-10-31 10:45:52,472 - INFO - Resized image size: (450, 349)
+2025-10-31 10:45:52,473 - INFO - Mean Shift parameters: spatial_radius=7, color_radius=25, max_level=2
+2025-10-31 10:45:52,561 - INFO - Mean Shift segmentation applied
+2025-10-31 10:45:52,754 - INFO - Number of segments (unique colors): 4817
+2025-10-31 10:45:52,754 - INFO - Applying K-means segmentation for comparison
+2025-10-31 10:45:53,126 - INFO - K-means segmentation applied with k=5
+2025-10-31 10:45:53,126 - INFO - Task 2 completed successfully
+2025-10-31 10:45:53,127 - INFO - ============================================================
+2025-10-31 10:45:53,127 - INFO - All tasks completed successfully!
+2025-10-31 10:45:53,127 - INFO - ============================================================

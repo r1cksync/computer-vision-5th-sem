@@ -1,0 +1,10 @@
+Date: Friday 10-Oct-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: 1. Understand and implement Adaboost ML algorithm
+
+https://medium.com/data-science/adaboost-classifier-explained-a-visual-guide-with-code-
+examples-fc0f25326d7b
+
+2. Implement real-time face detection using Viola Jones Algorithm in OpenCV.
+Reference: https://www.mygreatlearning.com/blog/viola-jones-algorithm/

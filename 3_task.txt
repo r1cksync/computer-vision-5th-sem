@@ -1,0 +1,14 @@
+Date: Friday 8-Aug-2025
+Time: 11am – 12:55pm
+Lab : Computer Programming Lab
+Objective: Explore and Experiment with opencv and scikit-image functions for
+1. Blob detection
+2. Harris Corner detection
+3. Image Pyramids
+4. Gabor filter banks
+
+Reference:
+https://opencv.org/blog/blob-detection-using-opencv/
+https://docs.opencv.org/3.4/d4/d7d/tutorial_harris_detector.html
+https://docs.opencv.org/4.x/dc/dff/tutorial_py_pyramids.html
+https://scikit-image.org/docs/0.25.x/auto_examples/features_detection/plot_gabor.html

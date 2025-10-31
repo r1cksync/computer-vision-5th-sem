@@ -1,0 +1,14 @@
+Date: Friday 17-Oct-2025
+Time: 11am – 12:55pm
+Lab : Computer Center Lab
+Objective: 1. In this experiment we're going to learn how to predict bbox coordinates and classes
+of objects with given images coords in dataset, using VGG16 (CNN) in Tensorflow. For this task
+we'll use regression for bbox prediction and classification to predict the class of the object.
+
+https://www.kaggle.com/code/maricinnamon/bounding-box-regression-object-classification/
+notebook#Multiclass-Classification-&-Bounding-Box-Regression-%7C-Caltech101
+
+Dataset
+https://www.kaggle.com/datasets/maricinnamon/caltech101-butterfly-dalmatian-dolphin/data?
+select=caltech101_classification
+https://www.kaggle.com/code/maricinnamon/bounding-box-regression-object-classification/input
